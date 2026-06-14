@@ -1,0 +1,43 @@
+body {
+  font-family: Arial;
+  background: #0f2027;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  width: 650px;
+  margin: auto;
+}
+
+input,
+select {
+  padding: 8px;
+  margin: 5px;
+  width: 80%;
+}
+
+button {
+  padding: 10px;
+  background: #00c6ff;
+  border: none;
+  cursor: pointer;
+}
+
+.card {
+  background: #1c2b36;
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid white;
+  padding: 5px;
+}
